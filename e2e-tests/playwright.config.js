@@ -38,13 +38,8 @@ export default defineConfig({
 			reuseExistingServer: !process.env.CI,
 			timeout: 120000,
 		},
-		{
-			command: "node server.js",
-			cwd: "../frontend-ssr",
-			port: 3000,
-			reuseExistingServer: !process.env.CI,
-			timeout: 120000,
-		},
+		// Next.js frontend-ssr запускается отдельно: cd frontend-ssr && npm run dev
+		// baseURL в use уже настроен на http://localhost:3000
 	],
 	projects: [
 		{
