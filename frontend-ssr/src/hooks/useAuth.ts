@@ -8,7 +8,7 @@ export interface AuthUser {
   displayName: string;
 }
 
-const USERS_URL = 'https://raw.githubusercontent.com/<USER>/<REPO>/main/tmp/users.json';
+const USERS_URL = 'https://raw.githubusercontent.com/fl2761009/pocketly-1/main/tmp/users.json';
 
 // Для локальной разработки раскомментируйте и замените URL:
 // const USERS_URL = 'http://localhost:3000/tmp/users.json';
