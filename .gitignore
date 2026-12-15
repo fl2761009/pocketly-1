@@ -34,3 +34,6 @@ yarn.lock
 .env
 .env.local
 .env.*.local
+
+# Temporary data files (for GitHub raw export)
+tmp/

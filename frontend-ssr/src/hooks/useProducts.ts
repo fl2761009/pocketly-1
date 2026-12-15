@@ -11,7 +11,7 @@ export interface Product {
   image: string;
 }
 
-const PRODUCTS_URL = 'https://raw.githubusercontent.com/fl2761009/pocketly-1/main/tmp/products.json';
+const PRODUCTS_URL = 'https://raw.githubusercontent.com/<USER>/<REPO>/main/tmp/products.json';
 
 // Для локальной разработки раскомментируйте и замените URL:
 // const PRODUCTS_URL = 'http://localhost:3000/tmp/products.json';
