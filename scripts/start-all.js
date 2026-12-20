@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 
-// Разделяем на группы: сначала лёгкий бэкенд
+// Разделяем на группы: сначала лёгкий бэкенд, затем Next.js фронтенд
 const services = [
 	{
 		name: "api-auth",
@@ -25,9 +25,13 @@ const services = [
 		delay: 1000,
 		color: "\x1b[33m",
 	},
+	{
+		name: "frontend-ssr",
+		cwd: resolve(root, "frontend-ssr"),
+		delay: 2500,
+		color: "\x1b[35m",
+	},
 ];
-
-// Next.js frontend-ssr запускается отдельно: cd frontend-ssr && npm run dev
 
 const RESET = "\x1b[0m";
 const children = [];
